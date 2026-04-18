@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FocusFlow: AI-Powered Student Productivity Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <h1>FocusFlow: AI-Powered Student Productivity Studio</h1>
+    </header>
+
+    <!-- LOGIN VIEW -->
+    <main id="login-view" class="view active">
+      <section class="card">
+        <h2>Login</h2>
+        <label class="field-label">Email</label>
+        <input id="email" type="email" placeholder="you@example.com" class="field-input" />
+        <button id="login-btn" class="primary-btn">Continue</button>
+      </section>
+    </main>
+
+    <!-- APP VIEW -->
+    <main id="app-view" class="view">
+      <section class="layout">
+        <section class="card wide">
+          <h2>Task &amp; Plan</h2>
+          <label class="field-label">Assignment / Task</label>
+          <input id="task-input" type="text" placeholder="e.g., ML assignment on CNN" class="field-input" />
+          <button id="plan-btn" class="primary-btn">Generate Plan</button>
+          <ol id="plan-list" class="plan-list"></ol>
+        </section>
+
+        <section class="grid-2">
+          <section class="card">
+            <h2>Focus Session</h2>
+            <div class="timer-display" id="timer-display">25:00</div>
+            <div class="timer-controls">
+              <button id="start-btn" class="primary-btn">Start</button>
+              <button id="pause-btn" class="secondary-btn">Pause</button>
+              <button id="reset-btn" class="danger-btn">Reset</button>
+            </div>
+          </section>
+
+          <section class="card">
+            <h2>Today</h2>
+            <div class="kpi-row">
+              <div class="kpi">
+                <span class="kpi-label">Focus time</span>
+                <span id="focus-minutes" class="kpi-value">0 min</span>
+              </div>
+              <div class="kpi">
+                <span class="kpi-label">Sessions</span>
+                <span id="sessions-done" class="kpi-value">0</span>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <section class="card">
+          <h2>Subjects Overview</h2>
+          <div class="subject-bars">
+            <div class="subject-bar">
+              <span class="subject-label">ML</span>
+              <div class="bar-outer">
+                <div id="bar-ml" class="bar-inner"></div>
+              </div>
+            </div>
+            <div class="subject-bar">
+              <span class="subject-label">Java</span>
+              <div class="bar-outer">
+                <div id="bar-java" class="bar-inner"></div>
+              </div>
+            </div>
+            <div class="subject-bar">
+              <span class="subject-label">DSA</span>
+              <div class="bar-outer">
+                <div id="bar-dsa" class="bar-inner"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>FocusFlow • Personal productivity tracker</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
